@@ -30,7 +30,7 @@ function Footer() {
             <h4>Contact Info</h4>
             <p>Email: planbanalo@gmail.com</p>
             <p>Phone: +91 88005 77221</p>
-            <p>Address: The Peach Jasmine CGHS, F22X+4WJ, Housing Board Colony, Sector 31, Gurugram, Haryana 122001</p>
+            
           </div>
 
           <div className="footer-section">

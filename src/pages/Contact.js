@@ -1,5 +1,5 @@
 import ContactForm from '../component/ContactForm';
-import { Mail, Phone, MapPin } from 'lucide-react';
+import { Mail, Phone } from 'lucide-react';
 import '../styles/Contact.css';
 import { Helmet } from "react-helmet-async";
 export const metadata = {

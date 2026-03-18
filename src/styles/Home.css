@@ -93,40 +93,50 @@
   color: var(--himalayan-dark);
 }
 .sacred-section {
-  background: var(--earth-beige);
-  padding: 160px 8%;
-   background:
+  padding: clamp(60px, 10vw, 160px) clamp(20px, 8vw, 120px);
+  background:
     linear-gradient(rgba(10,20,18,0.5), rgba(10,20,18,0.7)),
     url("https://media.istockphoto.com/id/492675760/photo/above-the-clouds.jpg?s=612x612&w=0&k=20&c=O8EPMbf1V6TVMFEAs8OB8rSBJfZUuCxjNdjU4YkN2bY=")
       center/cover no-repeat;
 }
 
+/* Layout */
 .sacred-container {
   display: flex;
-  gap: 120px;
-  align-items: flex-start;
-  
+  flex-wrap: wrap; /* 🔥 allows auto stacking */
+  gap: clamp(30px, 6vw, 120px);
+  align-items: center;
 }
 
+/* Left */
 .sacred-left {
-  flex: 1;
+  flex: 1 1 300px; /* 🔥 responsive flex basis */
 }
 
 .sacred-left h2 {
-  font-size: 54px;
+  font-size: clamp(26px, 5vw, 54px); /* 🔥 fluid scaling */
   font-family: 'Playfair Display', serif;
-  color: var(--himalayan-dark);
+  color: var(--earth-beige);
+  line-height: 1.2;
 }
 
+/* Right */
 .sacred-right {
-  flex: 1.2;
+  flex: 1 1 400px;
 }
 
 .sacred-right p {
-  font-size: 20px;
-  line-height: 1.9;
+  font-size: clamp(14px, 1.5vw, 20px); /* 🔥 fluid text */
+  line-height: 1.8;
   color: aliceblue;
-  margin-bottom: 30px;
+}
+
+/* Center align on smaller screens automatically */
+@media (max-width: 768px) {
+  .sacred-container {
+    text-align: center;
+    justify-content: center;
+  }
 }
 
 .highlight {

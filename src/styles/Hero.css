@@ -1,0 +1,54 @@
+.hero {
+  height: 100vh;
+  background: 
+    linear-gradient(
+      to bottom,
+      rgba(0,0,0,0.4),
+      rgba(15,28,26,0.95)
+    ),
+    url("https://images.wallpapersden.com/image/download/himalaya-4k_a2hra2aUmZqaraWkpJRpZWVlrWdnamU.jpg")
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding-left: 10%;
+}
+
+.hero-content {
+  color: var(--earth-beige);
+  max-width: 600px;
+}
+
+.hero-content h1 {
+  font-size: 70px;
+  font-weight: 500;
+  font-family: 'Playfair Display', serif;
+  line-height: 1.1;
+}
+
+.hero-content p {
+  margin-top: 25px;
+  font-size: 18px;
+  color: var(--mist-white);
+  letter-spacing: 1px;
+}
+
+.explore-btn {
+  margin-top: 40px;
+  padding: 14px 38px;
+  border-radius: 40px;
+  border: 1px solid var(--saffron-accent);
+  background: transparent;
+  color: var(--saffron-accent);
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.4s ease;
+  text-decoration: none;
+}
+
+.explore-btn:hover {
+  background: var(--saffron-accent);
+  color: black;
+}
+.hero-content link{
+  text-decoration: none;
+}

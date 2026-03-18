@@ -12,7 +12,10 @@
     animation: App-logo-spin infinite 20s linear;
   }
 }
-
+.swiper-button-next,
+.swiper-button-prev{
+color:white;
+}
 .App-header {
   background-color: #282c34;
   min-height: 100vh;
@@ -35,4 +38,7 @@
   to {
     transform: rotate(360deg);
   }
+}
+html {
+  scroll-behavior: smooth;
 }
